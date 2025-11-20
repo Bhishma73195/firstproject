@@ -1,2 +1,10 @@
+This project is the implementation of Task 1 from the Spring Framework Apps coursework.
+The goal is to create a simple Spring Boot application, write the first controller, understand the basics of HTTP requests, and build a simple MVC view using Thymeleaf.This project represents a simple Spring Boot application that shows, in general, how a web server processes HTTP requests and returns responses. HelloController contains two endpoints: GET / uses the @ResponseBody annotation to return plain text directly to the browser, showing how Spring handles simple HTTP responses. GET /greeting returns a Thymeleaf HTML view named greeting.html, which shows how Spring MVC connects controllers with frontend templates. An HTML file displays a welcome message and an image stored in the static folder. Combined, they show the essential Spring Boot workflow: receiving a request, processing it through a controller, and returning either plain text or a rendered HTML page. This whole project introduces how Spring Boot applications are structured, how MVC works, and how static resources and templates are served.
 
-this project includes code which displays the Vistula logo.
+<img width="1849" height="904" alt="Screenshot 2025-11-20 223957" src="https://github.com/user-attachments/assets/d0403252-c8b8-4331-936b-8292941b6171" /> 
+
+<img width="1367" height="956" alt="Screenshot 2025-11-20 231524" src="https://github.com/user-attachments/assets/eb6913a4-c09a-429b-a324-3fa10cd79fe3" />
+<img width="1362" height="891" alt="Screenshot 2025-11-20 231550" src="https://github.com/user-attachments/assets/802d8167-b65f-44ca-8855-fd8cf6c7977a" />
+<img width="1360" height="922" alt="Screenshot 2025-11-20 231558" src="https://github.com/user-attachments/assets/18fccf23-3b67-4c66-b945-e1085d04a35e" />
+<img width="1341" height="945" alt="Screenshot 2025-11-20 231617" src="https://github.com/user-attachments/assets/a747f3dd-0f39-4d49-8f56-8a3528c2307d" />
+<img width="1355" height="935" alt="Screenshot 2025-11-20 231642" src="https://github.com/user-attachments/assets/60595935-4159-4bb1-a283-524eade0a6f1" />
